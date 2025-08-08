@@ -1,7 +1,7 @@
 # 😂 Meme Popularity Prediction (Machine Learning Project)
 
-This project predicts whether a meme will become **popular or not** based on its features such as humor type, format, visual elements, and platform information.  
-It applies **machine learning classification techniques** to analyze and forecast meme virality trends.
+This project predicts whether a meme will become **popular or not** based on its features such as humor type, format, visual elements, and platform information 
+It applies **machine learning classification techniques** to analyze and forecast meme virality trends
 
 ---
 
